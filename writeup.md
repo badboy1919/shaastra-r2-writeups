@@ -1,9 +1,19 @@
-﻿# Round 2 Writeup — Team HackSphere
+﻿# Shaastra CTF Prelims Round 2 — Team HackSphere
 
-> Status: IN PROGRESS (live during CTF)
+Dec 18, 2026 · @badboy1919 + @_sh4d0w
 
-## How to read
-Each challenge folder contains the exact scripts used, committed live during the CTF.
+## Writeups
 
-## Challenges
-(to be filled as solved)
+(One section per challenge — same format as below, filled live during the CTF)
+
+### Example format
+
+#### <Challenge Name> (<category> / <pts>)
+
+**Flag:** `Shaastra{...}`
+
+**How:** one-two lines on the bug/technique.
+
+**Commands / Solver:** fenced code block with the exact script used.
+
+**Fix:** (web/crypto only) one line on remediation.
